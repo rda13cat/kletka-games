@@ -1,0 +1,2 @@
+# Kletka Games — app-ads.txt
+# После добавления приложения в РСЯ (partner.yandex.ru) вставить сюда официальную строку из раздела «app-ads.txt»
